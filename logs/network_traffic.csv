@@ -1,0 +1,5 @@
+timestamp,destination,port,scheme,method,url,request_size,response_size,status_code,duration_ms,error
+2026-12-07T13:48:44.866011+00:00,httpbin.org,443,https,GET,https://httpbin.org/get,0,258,200,543.95,
+2026-12-07T14:28:01.623355+00:00,example.com,443,https,GET,https://example.com/,0,334,200,38.72,
+2026-12-07T14:28:47.121005+00:00,jsonplaceholder.typicode.com,443,https,GET,https://jsonplaceholder.typicode.com/todos/1,0,70,200,250.67,
+2026-12-07T14:34:52.314464+00:00,httpbin.org,443,https,GET,https://httpbin.org/get,0,258,200,466.99,
